@@ -3,4 +3,4 @@ This wiki serves as the process journal for my Quake Map. Please the navigation 
 
 ## Purpose
 
-This journal will log the design procss
+This journal will log the design process 
