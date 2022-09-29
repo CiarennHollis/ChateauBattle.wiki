@@ -1,1 +1,6 @@
-This wiki serves as the process journal for my Quake Map. Please the navigation links on the side bar to access more information about each step of my design process.
+## Intro
+This wiki serves as the process journal for my Quake Map. Please the navigation links on the side bar to access more information.
+
+## Purpose
+
+This journal will log the design procss
