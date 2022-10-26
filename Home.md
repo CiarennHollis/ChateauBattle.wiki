@@ -24,5 +24,5 @@ This journal will log the design process of the creation of this level from the 
 * [3.0. Texturing](https://github.com/CiarennHollis/ChateauBattle/wiki/3.0.-Texturing)
 * [3.1. Lighting](https://github.com/CiarennHollis/ChateauBattle/wiki/3.1.-Lighting)
 
-## Post-Production
+## Postproduction
 * [9. Resources](https://github.com/CiarennHollis/ChateauBattle/wiki/9.0.--Resources)
