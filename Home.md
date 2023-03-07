@@ -26,6 +26,6 @@ This journal will log the design process of the creation of this level from the 
 * [3.2. Playtest 3](https://github.com/CiarennHollis/ChateauBattle/wiki/3.2-Playtest-3)
 
 ## Final Version
-* [4.0. Final Version](https://github.com/CiarennHollis/ChateauBattle/wiki/4.0.-Final-Version)
+* [4.0. Final Version](https://github.com/CiarennHollis/ChateauBattle/wiki/4.0.-Final-Map-Walkthrough)
 ## Postproduction
 * [9. Resources](https://github.com/CiarennHollis/ChateauBattle/wiki/9.0.--Resources)
