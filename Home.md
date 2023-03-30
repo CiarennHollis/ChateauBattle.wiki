@@ -1,9 +1,9 @@
 # Intro
-This wiki serves as the process journal for my Multiplayer Quake Map, Chateau Battle. Please the navigation links in the sidebar to access more information.
+This wiki serves as the process journal for my Multiplayer Quake Map, Chateau Battle. Please use the navigation links in the sidebar or the table of contents below to access more information.
 
 ## Purpose
 
-This journal will log the design process of the creation of this level from the idea and theming to the development.
+This journal logs the design process of the creation of this level from the idea and theming to the development.
 
 # Contents
 
